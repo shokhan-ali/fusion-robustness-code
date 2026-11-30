@@ -1,0 +1,189 @@
+{
+ "n_samples": 1797,
+ "n_classes": 10,
+ "view_A_dims": 64,
+ "view_B_dims": 31,
+ "runs_per_cell": 15,
+ "results": [
+  {
+   "method": "Unimodal A (pixels)",
+   "noise_sd": 0,
+   "acc_mean": 96.79,
+   "acc_sd": 0.87
+  },
+  {
+   "method": "Unimodal A (pixels)",
+   "noise_sd": 2,
+   "acc_mean": 67.55,
+   "acc_sd": 5.42
+  },
+  {
+   "method": "Unimodal A (pixels)",
+   "noise_sd": 4,
+   "acc_mean": 39.99,
+   "acc_sd": 4.95
+  },
+  {
+   "method": "Unimodal A (pixels)",
+   "noise_sd": 6,
+   "acc_mean": 28.12,
+   "acc_sd": 4.83
+  },
+  {
+   "method": "Unimodal A (pixels)",
+   "noise_sd": 8,
+   "acc_mean": 22.54,
+   "acc_sd": 3.55
+  },
+  {
+   "method": "Unimodal B (structure)",
+   "noise_sd": 0,
+   "acc_mean": 95.51,
+   "acc_sd": 0.97
+  },
+  {
+   "method": "Unimodal B (structure)",
+   "noise_sd": 2,
+   "acc_mean": 95.51,
+   "acc_sd": 0.97
+  },
+  {
+   "method": "Unimodal B (structure)",
+   "noise_sd": 4,
+   "acc_mean": 95.51,
+   "acc_sd": 0.97
+  },
+  {
+   "method": "Unimodal B (structure)",
+   "noise_sd": 6,
+   "acc_mean": 95.51,
+   "acc_sd": 0.97
+  },
+  {
+   "method": "Unimodal B (structure)",
+   "noise_sd": 8,
+   "acc_mean": 95.51,
+   "acc_sd": 0.97
+  },
+  {
+   "method": "Early fusion",
+   "noise_sd": 0,
+   "acc_mean": 97.89,
+   "acc_sd": 1.02
+  },
+  {
+   "method": "Early fusion",
+   "noise_sd": 2,
+   "acc_mean": 77.68,
+   "acc_sd": 3.87
+  },
+  {
+   "method": "Early fusion",
+   "noise_sd": 4,
+   "acc_mean": 50.12,
+   "acc_sd": 3.93
+  },
+  {
+   "method": "Early fusion",
+   "noise_sd": 6,
+   "acc_mean": 35.17,
+   "acc_sd": 3.52
+  },
+  {
+   "method": "Early fusion",
+   "noise_sd": 8,
+   "acc_mean": 26.97,
+   "acc_sd": 4.15
+  },
+  {
+   "method": "Late fusion (mean)",
+   "noise_sd": 0,
+   "acc_mean": 97.5,
+   "acc_sd": 0.95
+  },
+  {
+   "method": "Late fusion (mean)",
+   "noise_sd": 2,
+   "acc_mean": 85.62,
+   "acc_sd": 2.79
+  },
+  {
+   "method": "Late fusion (mean)",
+   "noise_sd": 4,
+   "acc_mean": 64.09,
+   "acc_sd": 4.7
+  },
+  {
+   "method": "Late fusion (mean)",
+   "noise_sd": 6,
+   "acc_mean": 50.64,
+   "acc_sd": 5.05
+  },
+  {
+   "method": "Late fusion (mean)",
+   "noise_sd": 8,
+   "acc_mean": 42.64,
+   "acc_sd": 5.88
+  },
+  {
+   "method": "Late fusion (confidence-weighted)",
+   "noise_sd": 0,
+   "acc_mean": 97.48,
+   "acc_sd": 0.97
+  },
+  {
+   "method": "Late fusion (confidence-weighted)",
+   "noise_sd": 2,
+   "acc_mean": 85.34,
+   "acc_sd": 2.86
+  },
+  {
+   "method": "Late fusion (confidence-weighted)",
+   "noise_sd": 4,
+   "acc_mean": 63.85,
+   "acc_sd": 4.69
+  },
+  {
+   "method": "Late fusion (confidence-weighted)",
+   "noise_sd": 6,
+   "acc_mean": 50.58,
+   "acc_sd": 4.99
+  },
+  {
+   "method": "Late fusion (confidence-weighted)",
+   "noise_sd": 8,
+   "acc_mean": 42.51,
+   "acc_sd": 5.69
+  },
+  {
+   "method": "Early fusion + modality-noise training",
+   "noise_sd": 0,
+   "acc_mean": 97.66,
+   "acc_sd": 0.92
+  },
+  {
+   "method": "Early fusion + modality-noise training",
+   "noise_sd": 2,
+   "acc_mean": 97.11,
+   "acc_sd": 1.04
+  },
+  {
+   "method": "Early fusion + modality-noise training",
+   "noise_sd": 4,
+   "acc_mean": 95.08,
+   "acc_sd": 1.1
+  },
+  {
+   "method": "Early fusion + modality-noise training",
+   "noise_sd": 6,
+   "acc_mean": 91.24,
+   "acc_sd": 1.5
+  },
+  {
+   "method": "Early fusion + modality-noise training",
+   "noise_sd": 8,
+   "acc_mean": 85.29,
+   "acc_sd": 1.39
+  }
+ ]
+}
